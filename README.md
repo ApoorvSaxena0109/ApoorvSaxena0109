@@ -1,6 +1,6 @@
 ## Hi, I'm Apoorv Saxena 👋
 
-Senior Software Engineer at **Advantech**, Taipei. I build container environments for Edge AI on NVIDIA, NXP and Qualcomm platforms, and I do PhD research in management at Yuan Ze University.
+Senior Software Engineer at **Advantech**, Taipei. I build container environments for Edge AI on NVIDIA, NXP and Qualcomm platforms.
 
 ### Projects
 - [**runthere**](https://github.com/ApoorvSaxena0109/runthere): a command-line tool that gives your coding agent a second computer, so its tests and builds run on your other machine. Open source, on [PyPI](https://pypi.org/project/runthere/) · [website](https://apoorvsaxena0109.github.io/runthere/)
